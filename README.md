@@ -144,3 +144,11 @@ roads and water instead of the basemap.
 - Fonts: Public Sans and IBM Plex Mono (Google Fonts).
 - Colour: `colour.colormap` trims the matplotlib colormap (default inferno) so the palest cells
   stay visible on white and the darkest don't swallow an outline.
+
+## Contributions
+
+Jones: Conceptualization, Methodology, Software, Validation, Visualization, Writing – review &
+editing, Supervision, Project administration.
+
+AI tools: Claude Code (Anthropic; Claude Opus models, 2026) — wrote the library, its tests,
+examples and documentation; directed and reviewed by Jones.
