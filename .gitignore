@@ -23,6 +23,15 @@ WLSKeyinfo*
 *token*
 service-account*.json
 
+# Two patterns above also hide files that must be committed (gitignore-starter, code standard
+# #46 and #54). Exact filenames only: the last matching pattern wins, so a glob such as
+# !*tokeniz* would un-ignore tokenizer_credentials.json. .env and token files stay ignored.
+!tokenizer.py
+!tokenizer.json
+!tokenizer_config.json
+!tokenizer.model
+!.env.example
+
 # --- data: keep raw out unless it is small, public and immutable --------
 data/raw/*
 data/interim/*
